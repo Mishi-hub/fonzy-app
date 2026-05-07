@@ -1,0 +1,29 @@
+# Dependencies (ye bohot bade hain, GitHub par mat jayein)
+node_modules/
+npm-debug.log*
+
+# Environment variables (ye sensitive hain, passwords hain)
+.env
+.env.local
+.env.production
+
+# Build files (ye dubara ban sakte hain)
+dist/
+build/
+.DS_Store
+
+# IDE files (VS Code ki settings)
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+logs/
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini
